@@ -2,7 +2,7 @@ url: https://github.com/QIU-KKKK/DeepSeek-Harness-BT-
 name: QIU-KKKK/DeepSeek-Harness-BT-
 category: tools
 description:
-  en: "Adds a BT and magnet search panel to the Web sidebar with two sources: 磁力猫 (Cilimao) and the Anime Garden index (dmhy, Mikan, Moe, ANi). Supports broad/precise matching, type filters, sorting, search history and favorites."
-  zh: "在左侧栏提供 BT / 磁力资源搜索面板，聚合 磁力猫 与 动漫花园（动漫花园、蜜柑计划、萌番组、ANi）两个来源，支持广泛/精准匹配、类型筛选、排序、搜索历史与收藏。"
+  en: "Adds a 21-source BT search panel and the bt_search agent tool to DeepSeek Harness, with filters, sorting, history, favorites, retries, and source health checks."
+  zh: "为 DeepSeek Harness 提供聚合 21 个来源的 BT 搜索面板和 bt_search 工具，支持筛选、排序、历史、收藏、重试与来源健康检查。"
 icon: https://raw.githubusercontent.com/QIU-KKKK/DeepSeek-Harness-BT-/main/assets/icon-180.png
-tarball: https://github.com/QIU-KKKK/DeepSeek-Harness-BT-/releases/download/v1.2.2/dsh-plugin-bt-search.tgz
+tarball: https://github.com/QIU-KKKK/DeepSeek-Harness-BT/releases/download/v1.2.5/dsh-plugin-bt-search.tgz
